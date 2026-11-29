@@ -81,7 +81,7 @@
 
 ## 📬 Conecta Conmigo
 
-- 🌐 **Portafolio:** [portafoliorogelio888.dpdns.org](https://portafoliorogelio888.dpdns.org/)
+- 🌐 **Portafolio:** [https://nexorasystem.site/](https://nexorasystem.site/)
 - 📧 **Correo Electrónico:** [rogeliovladimir2016@gmail.com](mailto:rogeliovladimir2016@gmail.com)
 - 💬 **WhatsApp:** [+591 68787985](https://wa.me/59168787985)
 - 📍 **Ubicación:** Santa Cruz de la Sierra, Bolivia
