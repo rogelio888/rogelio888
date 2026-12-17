@@ -79,15 +79,6 @@
 
 ---
 
-## Estadísticas de GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rogelio888&show_icons=true&theme=github_dark&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=2563eb&text_color=cbd5e1" alt="GitHub Stats de Rogelio Hinojosa" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rogelio888&layout=compact&theme=github_dark&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=2563eb&text_color=cbd5e1" alt="Lenguajes más usados por Rogelio Hinojosa" height="165" />
-</div>
-
----
-
 ## Conecta con RStech
 
 - **Web oficial (15 Demos):** [https://rstech.site/](https://rstech.site/)
